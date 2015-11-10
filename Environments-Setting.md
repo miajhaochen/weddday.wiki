@@ -1,4 +1,5 @@
-####建立 config/secure.yml Sample
+####建立 config/secure.yml Sample  
+######app_id, secret跟我要
 ```ruby
 defaults: &defaults
   facebook_app_id: ""
